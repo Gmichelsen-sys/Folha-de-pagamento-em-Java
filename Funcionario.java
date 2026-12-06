@@ -1,3 +1,12 @@
+//Atividade aula 06 - Estudo guiado avaliativo — Folha de pagamento em java
+    // Turma: ADS1AN-ESA1-90834648
+    // Curso: Análise e desenvolvimento de sistemas
+    // Professor: Alexandre de Oliveira 
+    // Aluno: Guilherme Michelsen Silva de Oliveira 
+    // Data: 10/11/2026
+
+
+
 public class Funcionario {
     private String nome;
     private double salarioMensal;
